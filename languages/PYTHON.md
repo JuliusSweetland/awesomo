@@ -13,6 +13,10 @@
 
 ## A
 
+[**Advanced Hybrid RAG**](https://github.com/ShashankS1011/advanced-hybrid-rag) lets you ask questions about your documents and get answers grounded in your files. It combines keyword and semantic search, ranks the most relevant passages, and streams replies through a web app and API.
+
+---
+
 [**asciinema**](https://github.com/asciinema/asciinema) is a terminal session recorder and the best companion of asciinema.org
 
 ![asciinema](https://camo.githubusercontent.com/d04a961654feef41e10eb3174ddf80a480b39eaa/68747470733a2f2f61736369696e656d612e6f72672f612f34323338332e706e67)
